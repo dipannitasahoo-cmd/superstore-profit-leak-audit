@@ -2,7 +2,7 @@
 
 **Question:** Where is profit being lost, and what should change?
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Key findings and actions
 | Finding | Action |
