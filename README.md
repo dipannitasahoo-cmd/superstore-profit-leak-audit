@@ -4,6 +4,8 @@
 
 ![Dashboard](Dashboard.png)
 
+**[⬇️ Download the Excel workbook](https://github.com/dipannitasahoo-cmd/superstore-profit-leak-audit/raw/main/Superstore_MIS.xlsx)** (GitHub can't preview Excel files)
+
 ## Key findings and actions
 | Finding | Action |
 |---|---|
