@@ -2,7 +2,7 @@
 
 **Question:** Where is profit being lost, and what should change?
 
-![Dashboard](Dashboard.png)
+![Dashboard](DASHBOARD.png)
 
 **[⬇️ Download the Excel workbook](https://github.com/dipannitasahoo-cmd/superstore-profit-leak-audit/raw/main/Superstore_MIS.xlsx)** (GitHub can't preview Excel files)
 
